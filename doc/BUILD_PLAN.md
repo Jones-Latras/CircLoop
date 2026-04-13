@@ -75,7 +75,7 @@
   npm install framer-motion recharts lucide-react react-leaflet leaflet @types/leaflet
   ```
 - [x] Install Google Fonts via `next/font`: `Syne` (700, 800) + `Inter` (400, 500, 600)
-- [ ] Configure `tailwind.config.ts` with custom design tokens:
+- [x] Configure custom Tailwind design tokens using Tailwind v4 `@theme inline` in `app/globals.css`
   - Colors: `forest` (#0D1F1A), `teal` (#00E5A0), `amber` (#F5A623), `ash` (#8A9A96)
   - Font families: `display` (Syne), `body` (Inter)
 - [x] Set up `app/globals.css` with CSS variables for the design system
@@ -196,13 +196,13 @@
 ## Phase 6 - Polish and Performance
 
 ### 6.1 Animations and Micro-interactions
-- [ ] Scroll-triggered section entry animations (fade + slide up) on all sections
+- [x] Scroll-triggered section entry animations (fade + slide up) on all sections
 - [x] Smooth anchor scroll navigation
 - [x] Hover effects on interactive elements
 - [ ] Module section transitions: background color shift as user scrolls through each module
 
 ### 6.2 Responsive Design
-- [ ] All sections fully responsive (mobile, tablet, desktop)
+- [x] All sections fully responsive (mobile, tablet, desktop)
 - [x] Navbar collapses to hamburger menu on mobile
 - [x] Module showcase sections stack vertically on mobile
 - [x] Demo pages adapt to single-column on mobile
@@ -235,7 +235,7 @@
 
 | Phase | Description | Status |
 |-------|-------------|--------|
-| 0 | Project Initialization | In Progress |
+| 0 | Project Initialization | Done |
 | 1 | Hero + Problem Sections | Done |
 | 2 | Architecture Diagram | Done |
 | 3 | Four Module Showcase Sections | Done |
