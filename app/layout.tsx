@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Inter, Syne } from "next/font/google";
 import "./globals.css";
+import "leaflet/dist/leaflet.css";
 
 const syne = Syne({
   variable: "--font-display",
