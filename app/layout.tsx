@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Inter, Syne } from "next/font/google";
+import { siteUrl } from "@/lib/site";
 import "./globals.css";
 import "leaflet/dist/leaflet.css";
 
@@ -18,6 +19,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
   title: "CircLoop - AI-Powered Circular Economy Platform for Caraga",
   description:
     "CircLoop connects waste generators, recyclers, local businesses, and LGUs across the Caraga region through four AI-powered modules: Smart Waste Scanner, Resource Marketplace, Food Waste Tracker, and Supply Chain Dashboard.",

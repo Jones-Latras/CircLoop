@@ -1,23 +1,22 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useMemo, useState } from "react";
 import dynamic from "next/dynamic";
 import { BarChart3, Leaf, TrendingUp } from "lucide-react";
-import {
-  Bar,
-  BarChart,
-  CartesianGrid,
-  ResponsiveContainer,
-  Tooltip,
-  XAxis,
-  YAxis,
-} from "recharts";
 
 const CaragaMap = dynamic(() => import("@/components/demo/CaragaMap"), {
   ssr: false,
   loading: () => (
     <div className="flex h-[280px] items-center justify-center rounded-2xl border border-surface-border bg-surface-raised text-sm text-ash">
       Loading map...
+    </div>
+  ),
+});
+const FoodWasteChart = dynamic(() => import("@/components/demo/FoodWasteChart"), {
+  ssr: false,
+  loading: () => (
+    <div className="flex h-full items-center justify-center rounded-2xl border border-surface-border bg-surface-raised text-sm text-ash">
+      Preparing chart...
     </div>
   ),
 });
@@ -40,11 +39,6 @@ export default function FoodWasteDemo() {
   const [category, setCategory] = useState("Prep Scraps");
   const [amount, setAmount] = useState("16");
   const [logs, setLogs] = useState(initialLogs);
-  const [chartReady, setChartReady] = useState(false);
-
-  useEffect(() => {
-    setChartReady(true);
-  }, []);
 
   const addLog = () => {
     const numericAmount = Number(amount);
@@ -113,28 +107,7 @@ export default function FoodWasteDemo() {
             <span className="text-sm font-semibold">Weekly Summary</span>
           </div>
           <div className="h-[300px] min-w-0">
-            {chartReady ? (
-              <ResponsiveContainer width="100%" height="100%">
-                <BarChart data={logs}>
-                  <CartesianGrid strokeDasharray="3 3" stroke="#243B33" />
-                  <XAxis dataKey="day" tick={{ fill: "#C4D0CB", fontSize: 12 }} />
-                  <YAxis tick={{ fill: "#C4D0CB", fontSize: 12 }} />
-                  <Tooltip
-                    contentStyle={{
-                      background: "#111F1B",
-                      border: "1px solid #243B33",
-                      borderRadius: "16px",
-                      color: "#E8EFEC",
-                    }}
-                  />
-                  <Bar dataKey="waste" fill="#F5A623" radius={[10, 10, 0, 0]} />
-                </BarChart>
-              </ResponsiveContainer>
-            ) : (
-              <div className="flex h-full items-center justify-center rounded-2xl border border-surface-border bg-surface-raised text-sm text-ash">
-                Preparing chart...
-              </div>
-            )}
+            <FoodWasteChart data={logs} />
           </div>
         </div>
       </div>

@@ -73,7 +73,7 @@ Recommendation: accept the Surigao buyer and bundle the lot with one additional 
     : "";
 
   return (
-    <div className="grid gap-8 xl:grid-cols-[260px_1fr_360px]">
+    <div className="grid gap-8 xl:grid-cols-[260px_minmax(0,1fr)_360px]">
       <aside className="space-y-6 rounded-3xl border border-surface-border bg-surface p-6">
         <div>
           <p className="text-xs font-semibold uppercase tracking-[0.22em] text-ash">
@@ -119,7 +119,7 @@ Recommendation: accept the Surigao buyer and bundle the lot with one additional 
         </div>
       </aside>
 
-      <section className="grid gap-4 md:grid-cols-2">
+      <section className="grid min-w-0 gap-4 md:grid-cols-2">
         {filteredListings.map((listing) => (
           <button
             key={listing.id}
@@ -151,7 +151,7 @@ Recommendation: accept the Surigao buyer and bundle the lot with one additional 
         ))}
       </section>
 
-      <aside className="rounded-3xl border border-surface-border bg-surface p-6">
+      <aside className="rounded-3xl border border-surface-border bg-surface p-6 xl:sticky xl:top-6">
         <div className="mb-4 flex items-center gap-2 text-blue">
           <Sparkles size={18} />
           <span className="text-sm font-semibold">AI Matching Panel</span>
@@ -162,7 +162,7 @@ Recommendation: accept the Surigao buyer and bundle the lot with one additional 
               Selected: {selectedListing.material}
             </p>
             <p className="mt-2 text-sm text-ash">
-              {selectedListing.location} · {selectedListing.volume}
+              {selectedListing.location} | {selectedListing.volume}
             </p>
             <div className="mt-6 whitespace-pre-line text-sm leading-7 text-ash-light">
               <TypewriterText text={aiMessage} speed={10} />

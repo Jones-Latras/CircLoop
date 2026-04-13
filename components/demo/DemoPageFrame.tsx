@@ -38,12 +38,12 @@ export default function DemoPageFrame({
               </Link>
               <ModuleTag module={module} />
             </div>
-            <div className="flex flex-wrap gap-2">
+            <div className="-mx-1 flex gap-2 overflow-x-auto px-1 pb-1 md:mx-0 md:flex-wrap md:overflow-visible md:px-0 md:pb-0">
               {demoLinks.map((link) => (
                 <Link
                   key={link.href}
                   href={link.href}
-                  className="rounded-full border border-surface-border px-3 py-1.5 text-xs font-medium text-ash transition-colors hover:border-teal/40 hover:text-teal"
+                  className="shrink-0 rounded-full border border-surface-border px-3 py-1.5 text-xs font-medium text-ash transition-colors hover:border-teal/40 hover:text-teal"
                 >
                   {link.label}
                 </Link>

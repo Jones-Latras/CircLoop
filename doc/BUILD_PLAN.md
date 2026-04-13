@@ -210,7 +210,7 @@
 ### 6.3 SEO + Metadata
 - [x] Set `<title>`, `<meta description>` for the landing page
 - [x] Add Open Graph tags for social sharing
-- [ ] Add `robots.txt` and `sitemap.xml`
+- [x] Add `robots.txt` and `sitemap.xml`
 - [ ] Semantic HTML structure (landmark regions, heading hierarchy)
 
 ### 6.4 Performance
