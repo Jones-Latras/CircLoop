@@ -1,13 +1,5 @@
-import Link from "next/link";
 import type { ReactNode } from "react";
-import ModuleTag from "@/components/ui/ModuleTag";
-
-const demoLinks = [
-  { href: "/scanner", label: "Scanner" },
-  { href: "/marketplace", label: "Marketplace" },
-  { href: "/food-waste", label: "Food Waste" },
-  { href: "/supply", label: "Supply Chain" },
-];
+import DemoPageNav from "@/components/demo/DemoPageNav";
 
 interface DemoPageFrameProps {
   module: 1 | 2 | 3 | 4;
@@ -27,28 +19,9 @@ export default function DemoPageFrame({
   return (
     <main className="min-h-screen bg-forest text-offwhite">
       <section className="border-b border-surface-border/80 bg-[radial-gradient(circle_at_top,_rgba(0,229,160,0.08),_transparent_40%),linear-gradient(180deg,_rgba(17,31,27,0.98),_rgba(13,31,26,1))]">
-        <div className="mx-auto max-w-7xl px-6 pb-12 pt-8">
-          <div className="mb-10 flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
-            <div className="flex flex-wrap items-center gap-3">
-              <Link
-                href="/"
-                className="rounded-full border border-surface-border bg-surface/60 px-4 py-2 text-xs font-medium text-ash transition-colors hover:border-teal/40 hover:text-teal"
-              >
-                Back to Landing Page
-              </Link>
-              <ModuleTag module={module} />
-            </div>
-            <div className="-mx-1 flex gap-2 overflow-x-auto px-1 pb-1 md:mx-0 md:flex-wrap md:overflow-visible md:px-0 md:pb-0">
-              {demoLinks.map((link) => (
-                <Link
-                  key={link.href}
-                  href={link.href}
-                  className="shrink-0 rounded-full border border-surface-border px-3 py-1.5 text-xs font-medium text-ash transition-colors hover:border-teal/40 hover:text-teal"
-                >
-                  {link.label}
-                </Link>
-              ))}
-            </div>
+        <div className="mx-auto max-w-7xl px-6 pb-12 pt-6">
+          <div className="sticky top-4 z-40 mb-12">
+            <DemoPageNav module={module} />
           </div>
 
           <div className="max-w-4xl">
