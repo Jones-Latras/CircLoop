@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import DemoPageFrame from "@/components/demo/DemoPageFrame";
-import SupplyDemo from "@/components/demo/SupplyDemo";
+import SupplyDemoLazy from "@/components/demo/lazy/SupplyDemoLazy";
 
 export const metadata: Metadata = {
   title: "CircLoop Supply Chain Demo",
@@ -21,7 +21,7 @@ export default function SupplyPage() {
       title="Give LGUs a live picture of recovery performance, flow bottlenecks, and policy opportunities."
       description="This dashboard prototype surfaces province-level recovery metrics, a simplified material-flow view, and a generated AI report aimed at municipal planning and circular-economy coordination."
     >
-      <SupplyDemo />
+      <SupplyDemoLazy />
     </DemoPageFrame>
   );
 }

@@ -3,7 +3,32 @@
 > next dev
 
 ▲ Next.js 16.2.3 (Turbopack)
-- Local:         http://localhost:3001
-- Network:       http://10.153.53.41:3001
-✓ Ready in 1219ms
-[?25h
+- Local:         http://localhost:3000
+- Network:       http://10.153.53.41:3000
+✓ Ready in 883ms
+Creating turbopack project {
+  dir: 'C:\\Users\\USER\\Documents\\Portfolio Projects\\circloop',
+  testMode: true
+}
+
+ GET /scanner 200 in 2.0s (next.js: 978ms, application-code: 1031ms)
+ GET /scanner 200 in 108ms (next.js: 7ms, application-code: 101ms)
+✓ Compiled in 1385ms
+ GET /scanner 200 in 644ms (next.js: 201ms, application-code: 443ms)
+ GET /scanner 200 in 353ms (next.js: 9ms, application-code: 344ms)
+ GET /scanner 200 in 355ms (next.js: 70ms, application-code: 285ms)
+ GET /scanner 200 in 363ms (next.js: 15ms, application-code: 348ms)
+ GET /scanner 200 in 359ms (next.js: 137ms, application-code: 222ms)
+ GET /scanner 200 in 241ms (next.js: 11ms, application-code: 230ms)
+ GET /scanner 200 in 433ms (next.js: 10ms, application-code: 422ms)
+ GET /scanner 200 in 364ms (next.js: 19ms, application-code: 345ms)
+ GET /scanner 200 in 367ms (next.js: 114ms, application-code: 252ms)
+ GET /scanner 200 in 372ms (next.js: 13ms, application-code: 359ms)
+ GET /scanner 200 in 373ms (next.js: 61ms, application-code: 312ms)
+ GET /scanner 200 in 416ms (next.js: 15ms, application-code: 401ms)
+ GET /scanner 200 in 316ms (next.js: 15ms, application-code: 301ms)
+ GET /scanner 200 in 231ms (next.js: 15ms, application-code: 215ms)
+ GET /scanner 200 in 149ms (next.js: 10ms, application-code: 140ms)
+ GET /scanner 200 in 150ms (next.js: 72ms, application-code: 77ms)
+ GET /scanner 200 in 326ms (next.js: 26ms, application-code: 300ms)
+ GET /scanner 200 in 127ms (next.js: 27ms, application-code: 100ms)

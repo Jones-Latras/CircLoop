@@ -4,6 +4,7 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 import { AlertTriangle, Leaf, TrendingUp, Wheat } from "lucide-react";
 import ModuleTag from "@/components/ui/ModuleTag";
+import ModuleSectionAura from "@/components/ui/ModuleSectionAura";
 
 const weekData = [
   { day: "Mon", actual: 12, forecast: null },
@@ -40,8 +41,9 @@ export default function FoodWasteTracker() {
     <section
       id="food-waste-tracker"
       aria-labelledby="food-waste-tracker-title"
-      className="relative py-section-sm md:py-section"
+      className="relative overflow-hidden py-section-sm md:py-section"
     >
+      <ModuleSectionAura tone="amber" side="left" />
       <div className="section-divider mb-20" />
       <div className="mx-auto max-w-7xl px-6">
         <div className="grid items-start gap-12 lg:grid-cols-2 lg:gap-20">

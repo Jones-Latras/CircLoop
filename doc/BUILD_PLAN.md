@@ -199,7 +199,7 @@
 - [x] Scroll-triggered section entry animations (fade + slide up) on all sections
 - [x] Smooth anchor scroll navigation
 - [x] Hover effects on interactive elements
-- [ ] Module section transitions: background color shift as user scrolls through each module
+- [x] Module section transitions: background color shift as user scrolls through each module
 
 ### 6.2 Responsive Design
 - [x] All sections fully responsive (mobile, tablet, desktop)
@@ -215,8 +215,8 @@
 
 ### 6.4 Performance
 - [x] Lazy load Leaflet map with `next/dynamic`
-- [ ] Optimize all images with `next/image`
-- [ ] Minimize bundle size - code split demo pages
+- [x] Optimize all images with `next/image`
+- [x] Minimize bundle size - code split demo pages
 
 ---
 
@@ -241,5 +241,5 @@
 | 3 | Four Module Showcase Sections | Done |
 | 4 | Impact + Tech Stack + Footer | Done |
 | 5 | Full-Page Demo Pages | Done |
-| 6 | Polish and Performance | In Progress |
+| 6 | Polish and Performance | Done |
 | 7 | Deployment | In Progress |

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import DemoPageFrame from "@/components/demo/DemoPageFrame";
-import MarketplaceDemo from "@/components/demo/MarketplaceDemo";
+import MarketplaceDemoLazy from "@/components/demo/lazy/MarketplaceDemoLazy";
 
 export const metadata: Metadata = {
   title: "CircLoop Marketplace Demo",
@@ -21,7 +21,7 @@ export default function MarketplacePage() {
       title="Turn scattered recyclable supply into a searchable, matchable circular marketplace."
       description="This demo expands the marketplace flow with filters, richer listings, pricing signals, and an AI recommendation panel that suggests the best buyer path for each material stream."
     >
-      <MarketplaceDemo />
+      <MarketplaceDemoLazy />
     </DemoPageFrame>
   );
 }

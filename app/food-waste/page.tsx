@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import DemoPageFrame from "@/components/demo/DemoPageFrame";
-import FoodWasteDemo from "@/components/demo/FoodWasteDemo";
+import FoodWasteDemoLazy from "@/components/demo/lazy/FoodWasteDemoLazy";
 
 export const metadata: Metadata = {
   title: "CircLoop Food Waste Demo",
@@ -21,7 +21,7 @@ export default function FoodWastePage() {
       title="Track daily food waste, forecast spikes, and redirect organics before they hit landfill."
       description="This demo shows the operating workflow for households, kitchens, and food businesses: log waste volumes, review the running weekly chart, inspect next-week forecasts, and map nearby organics partners."
     >
-      <FoodWasteDemo />
+      <FoodWasteDemoLazy />
     </DemoPageFrame>
   );
 }

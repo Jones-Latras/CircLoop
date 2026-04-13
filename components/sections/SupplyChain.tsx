@@ -5,6 +5,7 @@ import { motion } from "framer-motion";
 import { AlertCircle, BarChart3, Eye, Network } from "lucide-react";
 import ModuleTag from "@/components/ui/ModuleTag";
 import TypewriterText from "@/components/ui/TypewriterText";
+import ModuleSectionAura from "@/components/ui/ModuleSectionAura";
 
 const provinces = [
   { name: "Agusan del Norte", inflow: 245, outflow: 180, efficiency: 73 },
@@ -61,8 +62,9 @@ export default function SupplyChain() {
     <section
       id="supply-chain"
       aria-labelledby="supply-chain-title"
-      className="relative py-section-sm md:py-section"
+      className="relative overflow-hidden py-section-sm md:py-section"
     >
+      <ModuleSectionAura tone="purple" side="right" />
       <div className="section-divider mb-20" />
       <div className="mx-auto max-w-7xl px-6">
         <div className="grid items-start gap-12 lg:grid-cols-2 lg:gap-20">

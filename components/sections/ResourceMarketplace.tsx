@@ -5,6 +5,7 @@ import { motion } from "framer-motion";
 import { ArrowRight, Sparkles } from "lucide-react";
 import ModuleTag from "@/components/ui/ModuleTag";
 import TypewriterText from "@/components/ui/TypewriterText";
+import ModuleSectionAura from "@/components/ui/ModuleSectionAura";
 
 const listings = [
   {
@@ -72,8 +73,9 @@ export default function ResourceMarketplace() {
     <section
       id="resource-marketplace"
       aria-labelledby="resource-marketplace-title"
-      className="relative py-section-sm md:py-section"
+      className="relative overflow-hidden py-section-sm md:py-section"
     >
+      <ModuleSectionAura tone="blue" side="right" />
       <div className="section-divider mb-20" />
       <div className="mx-auto max-w-7xl px-6">
         <div className="grid items-start gap-12 lg:grid-cols-2 lg:gap-20">

@@ -4,6 +4,7 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 import { Award, Camera, CheckCircle, MapPin } from "lucide-react";
 import ModuleTag from "@/components/ui/ModuleTag";
+import ModuleSectionAura from "@/components/ui/ModuleSectionAura";
 
 const wasteItems = [
   {
@@ -76,8 +77,9 @@ export default function WasteScanner() {
     <section
       id="modules"
       aria-labelledby="waste-scanner-title"
-      className="relative py-section-sm md:py-section"
+      className="relative overflow-hidden py-section-sm md:py-section"
     >
+      <ModuleSectionAura tone="teal" side="left" />
       <div className="section-divider mb-20" />
       <div className="mx-auto max-w-7xl px-6">
         <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-20">

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import DemoPageFrame from "@/components/demo/DemoPageFrame";
-import ScannerDemo from "@/components/demo/ScannerDemo";
+import ScannerDemoLazy from "@/components/demo/lazy/ScannerDemoLazy";
 
 export const metadata: Metadata = {
   title: "CircLoop Scanner Demo",
@@ -21,7 +21,7 @@ export default function ScannerPage() {
       title="Scan waste, classify it fast, and route it to the right recovery point."
       description="This full-page demo simulates the CircLoop waste scanner experience: pick a waste stream, run the AI scan, inspect recyclability and carbon impact, and view the nearest recovery options across Caraga."
     >
-      <ScannerDemo />
+      <ScannerDemoLazy />
     </DemoPageFrame>
   );
 }
