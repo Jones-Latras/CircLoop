@@ -13,7 +13,11 @@ const moduleIcons = [
 
 export default function Hero() {
   return (
-    <section className="relative flex min-h-screen items-center justify-center overflow-hidden">
+    <section
+      id="hero"
+      aria-labelledby="hero-title"
+      className="relative flex min-h-screen items-center justify-center overflow-hidden"
+    >
       <div className="mesh-bg" />
 
       <div
@@ -37,6 +41,7 @@ export default function Hero() {
         </motion.div>
 
         <motion.h1
+          id="hero-title"
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.2 }}

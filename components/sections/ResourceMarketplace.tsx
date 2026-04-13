@@ -69,7 +69,11 @@ export default function ResourceMarketplace() {
   };
 
   return (
-    <section className="relative py-section-sm md:py-section">
+    <section
+      id="resource-marketplace"
+      aria-labelledby="resource-marketplace-title"
+      className="relative py-section-sm md:py-section"
+    >
       <div className="section-divider mb-20" />
       <div className="mx-auto max-w-7xl px-6">
         <div className="grid items-start gap-12 lg:grid-cols-2 lg:gap-20">
@@ -81,7 +85,10 @@ export default function ResourceMarketplace() {
             className="lg:order-2"
           >
             <ModuleTag module={2} className="mb-4" />
-            <h2 className="mb-6 mt-3 text-3xl font-bold sm:text-4xl md:text-5xl">
+            <h2
+              id="resource-marketplace-title"
+              className="mb-6 mt-3 text-3xl font-bold sm:text-4xl md:text-5xl"
+            >
               Resource
               <br />
               <span className="text-blue">Marketplace</span>
@@ -123,7 +130,7 @@ export default function ResourceMarketplace() {
               {listings.map((listing) => (
                 <div
                   key={listing.id}
-                  className={`flex items-center gap-4 rounded-xl border p-4 transition-all duration-300 ${
+                  className={`flex flex-col items-start gap-3 rounded-xl border p-4 transition-all duration-300 sm:flex-row sm:items-center sm:gap-4 ${
                     selectedListing === listing.id
                       ? "border-blue/40 bg-blue/5"
                       : "border-surface-border bg-surface-raised hover:border-blue/20"
@@ -140,7 +147,7 @@ export default function ResourceMarketplace() {
                       {listing.seller} | {listing.quantity}
                     </p>
                   </div>
-                  <div className="flex-shrink-0 text-right">
+                  <div className="w-full flex-shrink-0 text-left sm:w-auto sm:text-right">
                     <p className="text-sm font-semibold text-blue">
                       {listing.price}
                     </p>

@@ -32,12 +32,19 @@ const techStack = [
 
 export default function TechStack() {
   return (
-    <section id="tech" className="relative py-section-sm md:py-section">
+    <section
+      id="tech"
+      aria-labelledby="tech-title"
+      className="relative py-section-sm md:py-section"
+    >
       <div className="section-divider mb-20" />
       <div className="mx-auto max-w-7xl px-6">
         <div className="mb-16 text-center">
           <SectionLabel>Technology</SectionLabel>
-          <h2 className="mt-4 text-3xl font-bold sm:text-4xl md:text-5xl">
+          <h2
+            id="tech-title"
+            className="mt-4 text-3xl font-bold sm:text-4xl md:text-5xl"
+          >
             Built on <span className="gradient-text">Proven Technology</span>
           </h2>
           <p className="mx-auto mt-4 max-w-xl text-ash">

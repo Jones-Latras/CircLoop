@@ -73,7 +73,11 @@ export default function WasteScanner() {
   };
 
   return (
-    <section id="modules" className="relative py-section-sm md:py-section">
+    <section
+      id="modules"
+      aria-labelledby="waste-scanner-title"
+      className="relative py-section-sm md:py-section"
+    >
       <div className="section-divider mb-20" />
       <div className="mx-auto max-w-7xl px-6">
         <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-20">
@@ -84,7 +88,10 @@ export default function WasteScanner() {
             transition={{ duration: 0.7 }}
           >
             <ModuleTag module={1} className="mb-4" />
-            <h2 className="mb-6 mt-3 text-3xl font-bold sm:text-4xl md:text-5xl">
+            <h2
+              id="waste-scanner-title"
+              className="mb-6 mt-3 text-3xl font-bold sm:text-4xl md:text-5xl"
+            >
               Smart Waste
               <br />
               <span className="text-teal">Scanner</span>
@@ -122,7 +129,7 @@ export default function WasteScanner() {
               Interactive Demo
             </div>
 
-            <div className="mb-6 grid grid-cols-4 gap-3">
+            <div className="mb-6 grid grid-cols-2 gap-3 sm:grid-cols-4">
               {wasteItems.map((item) => (
                 <button
                   key={item.id}

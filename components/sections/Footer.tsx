@@ -23,7 +23,10 @@ export default function Footer() {
 
   return (
     <footer className="relative">
-      <section className="relative overflow-hidden py-section-sm md:py-section">
+      <section
+        aria-labelledby="footer-cta-title"
+        className="relative overflow-hidden py-section-sm md:py-section"
+      >
         <div className="section-divider mb-20" />
 
         <div className="pointer-events-none absolute inset-0">
@@ -32,6 +35,7 @@ export default function Footer() {
 
         <div className="relative mx-auto max-w-3xl px-6 text-center">
           <motion.h2
+            id="footer-cta-title"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -98,7 +102,7 @@ export default function Footer() {
             </span>
           </div>
 
-          <div className="flex items-center gap-6">
+          <nav aria-label="Footer links" className="flex items-center gap-6">
             <a
               href="#"
               className="flex items-center gap-1.5 text-xs text-ash transition-colors hover:text-teal"
@@ -120,7 +124,7 @@ export default function Footer() {
               <Mail size={14} />
               Contact
             </a>
-          </div>
+          </nav>
 
           <p className="text-xs text-ash/50">
             Built for Hackathon 2026 | Caraga Region, Philippines

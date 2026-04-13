@@ -16,11 +16,18 @@ export default function Architecture() {
   const [activeModule, setActiveModule] = useState<number | null>(null);
 
   return (
-    <section id="architecture" className="py-section-sm md:py-section relative">
+    <section
+      id="architecture"
+      aria-labelledby="architecture-title"
+      className="py-section-sm md:py-section relative"
+    >
       <div className="max-w-7xl mx-auto px-6">
         <div className="text-center mb-16">
           <SectionLabel>Platform Architecture</SectionLabel>
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-display font-bold mt-4">
+          <h2
+            id="architecture-title"
+            className="text-3xl sm:text-4xl md:text-5xl font-display font-bold mt-4"
+          >
             How It All <span className="gradient-text">Connects</span>
           </h2>
           <p className="text-ash mt-4 max-w-xl mx-auto">

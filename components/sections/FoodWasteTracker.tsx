@@ -37,7 +37,11 @@ export default function FoodWasteTracker() {
   const maxVal = Math.max(...data.map((item) => item.actual ?? item.forecast ?? 0));
 
   return (
-    <section className="relative py-section-sm md:py-section">
+    <section
+      id="food-waste-tracker"
+      aria-labelledby="food-waste-tracker-title"
+      className="relative py-section-sm md:py-section"
+    >
       <div className="section-divider mb-20" />
       <div className="mx-auto max-w-7xl px-6">
         <div className="grid items-start gap-12 lg:grid-cols-2 lg:gap-20">
@@ -48,7 +52,10 @@ export default function FoodWasteTracker() {
             transition={{ duration: 0.7 }}
           >
             <ModuleTag module={3} className="mb-4" />
-            <h2 className="mb-6 mt-3 text-3xl font-bold sm:text-4xl md:text-5xl">
+            <h2
+              id="food-waste-tracker-title"
+              className="mb-6 mt-3 text-3xl font-bold sm:text-4xl md:text-5xl"
+            >
               Food Waste
               <br />
               <span className="text-amber">Tracker</span>
@@ -91,7 +98,7 @@ export default function FoodWasteTracker() {
             transition={{ duration: 0.7, delay: 0.2 }}
             className="rounded-2xl border border-surface-border bg-surface p-6 md:p-8"
           >
-            <div className="mb-6 flex items-center justify-between">
+            <div className="mb-6 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
               <div className="text-xs font-medium uppercase tracking-wider text-ash">
                 Weekly Food Waste (kg)
               </div>

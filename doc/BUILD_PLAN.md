@@ -204,14 +204,14 @@
 ### 6.2 Responsive Design
 - [ ] All sections fully responsive (mobile, tablet, desktop)
 - [x] Navbar collapses to hamburger menu on mobile
-- [ ] Module showcase sections stack vertically on mobile
+- [x] Module showcase sections stack vertically on mobile
 - [x] Demo pages adapt to single-column on mobile
 
 ### 6.3 SEO + Metadata
 - [x] Set `<title>`, `<meta description>` for the landing page
 - [x] Add Open Graph tags for social sharing
 - [x] Add `robots.txt` and `sitemap.xml`
-- [ ] Semantic HTML structure (landmark regions, heading hierarchy)
+- [x] Semantic HTML structure (landmark regions, heading hierarchy)
 
 ### 6.4 Performance
 - [x] Lazy load Leaflet map with `next/dynamic`

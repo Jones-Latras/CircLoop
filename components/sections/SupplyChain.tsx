@@ -58,7 +58,11 @@ export default function SupplyChain() {
   };
 
   return (
-    <section className="relative py-section-sm md:py-section">
+    <section
+      id="supply-chain"
+      aria-labelledby="supply-chain-title"
+      className="relative py-section-sm md:py-section"
+    >
       <div className="section-divider mb-20" />
       <div className="mx-auto max-w-7xl px-6">
         <div className="grid items-start gap-12 lg:grid-cols-2 lg:gap-20">
@@ -70,7 +74,10 @@ export default function SupplyChain() {
             className="lg:order-2"
           >
             <ModuleTag module={4} className="mb-4" />
-            <h2 className="mb-6 mt-3 text-3xl font-bold sm:text-4xl md:text-5xl">
+            <h2
+              id="supply-chain-title"
+              className="mb-6 mt-3 text-3xl font-bold sm:text-4xl md:text-5xl"
+            >
               Supply Chain
               <br />
               <span className="text-purple">Dashboard</span>
@@ -172,58 +179,60 @@ export default function SupplyChain() {
               </svg>
             </div>
 
-            <div className="mb-6 space-y-2">
-              <div className="mb-1 grid grid-cols-4 px-3 text-[10px] uppercase tracking-wider text-ash">
-                <span>Province</span>
-                <span className="text-right">In</span>
-                <span className="text-right">Out</span>
-                <span className="text-right">Efficiency</span>
-              </div>
-              {provinces.map((province) => (
-                <div
-                  key={province.name}
-                  className="grid grid-cols-4 items-center rounded-lg px-3 py-2 text-sm transition-colors hover:bg-surface-raised"
-                >
-                  <span className="truncate text-xs font-medium text-offwhite">
-                    {province.name}
-                  </span>
-                  <span className="text-right text-xs text-ash">
-                    {province.inflow}
-                  </span>
-                  <span className="text-right text-xs text-ash">
-                    {province.outflow}
-                  </span>
-                  <div className="flex items-center justify-end gap-2">
-                    <div className="h-1.5 w-12 overflow-hidden rounded-full bg-surface-border">
-                      <div
-                        className="h-full rounded-full"
+            <div className="mb-6 overflow-x-auto">
+              <div className="min-w-[320px] space-y-2">
+                <div className="mb-1 grid grid-cols-4 px-3 text-[10px] uppercase tracking-wider text-ash">
+                  <span>Province</span>
+                  <span className="text-right">In</span>
+                  <span className="text-right">Out</span>
+                  <span className="text-right">Efficiency</span>
+                </div>
+                {provinces.map((province) => (
+                  <div
+                    key={province.name}
+                    className="grid grid-cols-4 items-center rounded-lg px-3 py-2 text-sm transition-colors hover:bg-surface-raised"
+                  >
+                    <span className="truncate text-xs font-medium text-offwhite">
+                      {province.name}
+                    </span>
+                    <span className="text-right text-xs text-ash">
+                      {province.inflow}
+                    </span>
+                    <span className="text-right text-xs text-ash">
+                      {province.outflow}
+                    </span>
+                    <div className="flex items-center justify-end gap-2">
+                      <div className="h-1.5 w-12 overflow-hidden rounded-full bg-surface-border">
+                        <div
+                          className="h-full rounded-full"
+                          style={{
+                            width: `${province.efficiency}%`,
+                            backgroundColor:
+                              province.efficiency > 75
+                                ? "#00E5A0"
+                                : province.efficiency > 60
+                                  ? "#F5A623"
+                                  : "#EF4444",
+                          }}
+                        />
+                      </div>
+                      <span
+                        className="text-xs font-medium"
                         style={{
-                          width: `${province.efficiency}%`,
-                          backgroundColor:
+                          color:
                             province.efficiency > 75
                               ? "#00E5A0"
                               : province.efficiency > 60
                                 ? "#F5A623"
                                 : "#EF4444",
                         }}
-                      />
+                      >
+                        {province.efficiency}%
+                      </span>
                     </div>
-                    <span
-                      className="text-xs font-medium"
-                      style={{
-                        color:
-                          province.efficiency > 75
-                            ? "#00E5A0"
-                            : province.efficiency > 60
-                              ? "#F5A623"
-                              : "#EF4444",
-                      }}
-                    >
-                      {province.efficiency}%
-                    </span>
                   </div>
-                </div>
-              ))}
+                ))}
+              </div>
             </div>
 
             <button

@@ -13,8 +13,10 @@ import Footer from "@/components/sections/Footer";
 export default function Home() {
   return (
     <>
-      <Navbar />
-      <main>
+      <header>
+        <Navbar />
+      </header>
+      <main id="main-content">
         <Hero />
         <Problem />
         <Architecture />

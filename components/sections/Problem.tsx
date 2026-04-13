@@ -74,10 +74,17 @@ const fadeInUp = {
 
 export default function Problem() {
   return (
-    <section className="relative py-section-sm md:py-section">
+    <section
+      id="problem"
+      aria-labelledby="problem-title"
+      className="relative py-section-sm md:py-section"
+    >
       <div className="mx-auto max-w-7xl px-6">
         <SectionLabel>The Problem</SectionLabel>
-        <h2 className="mb-16 mt-4 text-3xl font-bold sm:text-4xl md:text-5xl">
+        <h2
+          id="problem-title"
+          className="mb-16 mt-4 text-3xl font-bold sm:text-4xl md:text-5xl"
+        >
           Caraga&apos;s Waste Crisis -
           <br />
           <span className="text-ash">By the Numbers</span>
