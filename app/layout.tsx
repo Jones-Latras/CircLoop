@@ -1,0 +1,49 @@
+import type { Metadata } from "next";
+import { Inter, Syne } from "next/font/google";
+import "./globals.css";
+
+const syne = Syne({
+  variable: "--font-display",
+  subsets: ["latin"],
+  weight: ["700", "800"],
+  display: "swap",
+});
+
+const inter = Inter({
+  variable: "--font-body",
+  subsets: ["latin"],
+  weight: ["400", "500", "600"],
+  display: "swap",
+});
+
+export const metadata: Metadata = {
+  title: "CircLoop - AI-Powered Circular Economy Platform for Caraga",
+  description:
+    "CircLoop connects waste generators, recyclers, local businesses, and LGUs across the Caraga region through four AI-powered modules: Smart Waste Scanner, Resource Marketplace, Food Waste Tracker, and Supply Chain Dashboard.",
+  keywords: [
+    "circular economy",
+    "Caraga",
+    "waste management",
+    "AI",
+    "recycling",
+    "Philippines",
+  ],
+  openGraph: {
+    title: "CircLoop - AI-Powered Circular Economy Platform",
+    description:
+      "Turning Caraga's waste into a circular resource economy with AI.",
+    type: "website",
+  },
+};
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  return (
+    <html lang="en" className={`${syne.variable} ${inter.variable}`}>
+      <body className="min-h-screen">{children}</body>
+    </html>
+  );
+}
